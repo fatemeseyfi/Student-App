@@ -1,0 +1,257 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  direction: rtl;
+  text-align: right;
+  background: #f5f7fa;
+  min-height: 100vh;
+  color: #333;
+}
+
+/* Dashboard Container */
+.dashboard_container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+/* Main Container */
+.container {
+  flex: 1;
+  max-width: calc(100vw - 280px);
+  margin: 0;
+  padding: 2rem;
+  background: #f5f7fa;
+  min-height: 100vh;
+  margin-right: 280px;
+}
+
+/* Page Title */
+.container h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #2c5aa0;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  border-bottom: 2px solid #2c5aa0;
+  padding-bottom: 0.5rem;
+}
+
+/* Balance Box */
+.balance_box {
+  background: #fff;
+  border: 1px solid #d4d9df;
+  padding: 1.5rem;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.balance_box span {
+  font-size: 1.1rem;
+  color: #495057;
+  font-weight: 500;
+}
+
+.balance_box strong {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.balance_box.positive strong {
+  color: #28a745;
+}
+
+.balance_box.negative strong {
+  color: #dc3545;
+}
+
+/* Section Title */
+.container h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #2c5aa0;
+  margin-bottom: 1rem;
+  margin-top: 2rem;
+}
+
+/* Transaction Table */
+.transaction_table {
+  width: 100%;
+  background: white;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid #d4d9df;
+  margin-bottom: 2rem;
+  border-collapse: collapse;
+}
+
+.transaction_table thead {
+  background: #f8f9fa;
+}
+
+.transaction_table th,
+.transaction_table td {
+  padding: 0.75rem;
+  text-align: center;
+  border-bottom: 1px solid #e9ecef;
+  font-size: 0.9rem;
+}
+
+.transaction_table th {
+  font-weight: 600;
+  color: #495057;
+}
+
+.transaction_table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.transaction_table tbody tr:nth-child(even) {
+  background: #fdfdfd;
+}
+
+/* Transaction Amount Colors */
+.transaction_table .credit {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.transaction_table .debit {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+/* Pay Button */
+.pay_button {
+  width: 150px;
+  background: #2c5aa0;
+  color: white;
+  border: none;
+  padding: 0.9rem 2rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.pay_button:hover {
+  background: #1e3d6f;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(44, 90, 160, 0.3);
+}
+
+/* Statistics Cards */
+.stats_container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.stat_card {
+  background: white;
+  border: 1px solid #d4d9df;
+  border-radius: 4px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.stat_card h4 {
+  font-size: 0.9rem;
+  color: #6c757d;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.stat_card .stat_value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2c5aa0;
+}
+
+.stat_card.positive .stat_value {
+  color: #28a745;
+}
+
+.stat_card.negative .stat_value {
+  color: #dc3545;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    max-width: calc(100vw - 240px);
+    margin-right: 240px;
+    padding: 1rem;
+  }
+  
+  .container h2 {
+    font-size: 1.5rem;
+  }
+  
+  .balance_box {
+    flex-direction: column;
+    gap: 0.75rem;
+    text-align: center;
+  }
+  
+  .transaction_table {
+    overflow-x: auto;
+  }
+  
+  .transaction_table table {
+    min-width: 600px;
+  }
+  
+  .stats_container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    max-width: calc(100vw - 200px);
+    margin-right: 200px;
+    padding: 0.75rem;
+  }
+  
+  .container h2 {
+    font-size: 1.4rem;
+  }
+  
+  .container h3 {
+    font-size: 1.2rem;
+  }
+  
+  .balance_box {
+    padding: 1rem;
+  }
+  
+  .transaction_table th,
+  .transaction_table td {
+    padding: 0.5rem;
+    font-size: 0.8rem;
+  }
+  
+  .pay_button {
+    font-size: 1rem;
+    padding: 0.875rem 1.5rem;
+  }
+}

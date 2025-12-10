@@ -1,0 +1,387 @@
+
+@font-face {
+  font-family: 'ArabicDisplayMedium';
+  src: url('../../Fonts/ARABICUIDISPLAYMEDIUM.OTF') format('opentype');
+}
+
+/* Dashboard Container */
+.dashboard_container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row-reverse;
+}
+.dashboard_container h2, p, button, h3, label, input{
+    font-family: 'ArabicDisplayMedium';
+
+}
+/* .dashboard_navbar {
+  background: #fff;
+  border-left: 1px solid #e0e6ed;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: -1px 0 5px rgba(0, 0, 0, 0.05);
+  width: 280px;
+  min-height: 100vh;
+  position: fixed;
+  right: 0;
+  top: 0;
+  z-index: 100;
+}
+
+.dashborad_icon {
+  width: 50px;
+  height: 50px;
+  background: #2c5aa0;
+  border-radius: 4px;
+  flex-shrink: 0;
+  margin: 0 auto;
+}
+
+.navbar_container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.navbar_container button {
+  background: #fff;
+  border: 1px solid #d4d9df;
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  color: #495057;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.navbar_container button:hover {
+  background: #e9ecef;
+  border-color: #adb5bd;
+}
+
+.navbar_container button a {
+  text-decoration: none;
+  color: inherit;
+} */
+
+
+@font-face {
+  font-family: 'ArabicDisplayBold';
+  src: url('../../Fonts/ARABICUIDISPLAYBOLD.OTF') format('opentype');
+}
+
+@font-face {
+  font-family: 'ArabicDisplayMedium';
+  src: url('../../Fonts/ARABICUIDISPLAYMEDIUM.OTF') format('opentype');
+}
+
+/* Main Container */
+.container {
+  flex: 1;
+  max-width: calc(100vw - 280px);
+  margin: 0;
+  padding: 2rem;
+  background: #f5f7fa;
+  min-height: 100vh;
+  margin-right: 280px;
+}
+
+/* User Info Box Styles */
+.user_info_box {
+  background: #fff;
+  border: 1px solid #d4d9df;
+  border-radius: 4px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.user_info_box h2 {
+  color: #2c5aa0;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  border-bottom: 2px solid #2c5aa0;
+  padding-bottom: 0.5rem;
+}
+
+.user_info_box p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #495057;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f1f3f4;
+}
+
+.user_info_box p:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.user_info_box p strong {
+  color: #2c5aa0;
+  font-weight: 600;
+  min-width: 140px;
+  text-align: right;
+}
+
+.user_info_box span {
+  color: #333;
+  font-weight: 500;
+  text-align: left;
+  flex: 1;
+}
+
+/* Special styling for credit amount */
+#credit {
+  color: #2c5aa0;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* Edit Button */
+.edit_btn {
+  background: #2c5aa0;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  margin-left: 1.5rem;
+  width: 100%;
+  max-width: 200px;
+}
+
+.edit_btn:hover {
+  background: #1e3d6f;
+}
+
+/* Edit Form */
+.edit_form {
+  background: #fff;
+  border: 1px solid #d4d9df;
+  border-radius: 4px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.edit_form h3 {
+  color: #2c5aa0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  border-bottom: 2px solid #2c5aa0;
+  padding-bottom: 0.5rem;
+}
+
+.edit_form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #495057;
+  font-size: 0.95rem;
+}
+
+.edit_form input[type="text"],
+.edit_form input[type="email"],
+.edit_form input[type="password"] {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  background: white;
+}
+
+.edit_form input[type="text"]:focus,
+.edit_form input[type="email"]:focus,
+.edit_form input[type="password"]:focus {
+  outline: none;
+  border-color: #2c5aa0;
+  box-shadow: 0 0 0 2px rgba(44, 90, 160, 0.1);
+}
+
+/* Save Button */
+.save_btn {
+  width: 150px;
+  height: 40px;
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.cancel_btn {
+  width: 150px;
+  height: 40px;
+  background:#dc3545;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 20px;
+}
+
+.save_btn:hover {
+  background: #218838;
+}
+
+/* Logout Box */
+.logout_box {
+  width: 150px;
+  background: #fff;
+  border: 1px solid #d4d9df;
+  border-radius: 4px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Logout Button */
+#logout_btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  max-width: 250px;
+}
+
+#logout_btn:hover {
+  background: #c82333;
+}
+
+/* Hidden Class */
+.hidden {
+  display: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .dashboard_navbar {
+    width: 240px;
+  }
+  
+  .container {
+    max-width: calc(100vw - 240px);
+    margin-right: 240px;
+    padding: 1rem;
+  }
+  
+  .user_info_box {
+    padding: 1rem;
+  }
+  
+  .user_info_box h2 {
+    font-size: 1.2rem;
+  }
+  
+  .user_info_box p {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+  
+  .user_info_box p strong {
+    min-width: auto;
+  }
+  
+  .user_info_box span {
+    text-align: right;
+  }
+  
+  .edit_form {
+    padding: 1rem;
+  }
+  
+  .edit_form h3 {
+    font-size: 1.1rem;
+  }
+  
+  .logout_box {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard_navbar {
+    width: 200px;
+  }
+  
+  .container {
+    max-width: calc(100vw - 200px);
+    margin-right: 200px;
+    padding: 0.75rem;
+  }
+  
+  .navbar_container button {
+    padding: 0.6rem 0.8rem;
+    font-size: 0.85rem;
+  }
+  
+  .user_info_box {
+    padding: 0.75rem;
+  }
+  
+  .user_info_box h2 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .user_info_box p {
+    font-size: 0.9rem;
+    padding: 0.4rem 0;
+  }
+  
+  .edit_form {
+    padding: 0.75rem;
+  }
+  
+  .edit_form h3 {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .edit_form input[type="text"],
+  .edit_form input[type="email"],
+  .edit_form input[type="password"] {
+    padding: 0.6rem;
+    font-size: 0.85rem;
+  }
+  
+  .edit_btn,
+  .save_btn,
+  #logout_btn {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+  }
+  
+  .logout_box {
+    padding: 0.75rem;
+  }
+}
